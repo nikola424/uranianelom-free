@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" stroke="#e88a90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- centre petal -->
+  <path d="M120 150 C100 120 102 72 120 34 C138 72 140 120 120 150Z"/>
+  <path d="M120 140 C112 116 112 84 120 56" opacity=".55"/>
+  <!-- inner side petals -->
+  <path d="M118 152 C88 138 72 104 76 64 C100 82 116 112 118 152Z"/>
+  <path d="M122 152 C152 138 168 104 164 64 C140 82 124 112 122 152Z"/>
+  <path d="M112 140 C96 126 88 106 86 86" opacity=".55"/>
+  <path d="M128 140 C144 126 152 106 154 86" opacity=".55"/>
+  <!-- outer petals -->
+  <path d="M116 154 C78 156 46 134 32 100 C62 98 96 116 116 154Z"/>
+  <path d="M124 154 C162 156 194 134 208 100 C178 98 144 116 124 154Z"/>
+  <path d="M104 150 C80 144 60 130 48 112" opacity=".55"/>
+  <path d="M136 150 C160 144 180 130 192 112" opacity=".55"/>
+  <!-- low petals -->
+  <path d="M120 156 C92 170 58 170 30 156 C58 142 94 144 120 156Z"/>
+  <path d="M120 156 C148 170 182 170 210 156 C182 142 146 144 120 156Z"/>
+  <!-- water lines -->
+  <path d="M70 182 C96 176 144 176 170 182" opacity=".6"/>
+  <path d="M92 192 C108 188 132 188 148 192" opacity=".45"/>
+</svg>
