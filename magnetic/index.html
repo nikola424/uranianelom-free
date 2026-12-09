@@ -113,9 +113,10 @@ footer a{color:#fff}
 .intro{max-width:620px;margin:-8px auto 34px;text-align:center;font-size:18px;line-height:1.55}
 .sec.glowR{background-color:var(--pink2)}
 .intro{color:var(--ink)}
-.visual .cut{height:470px;left:-10px}
-.visual .phones{left:345px}
-@media(max-width:900px){.visual .cut{height:360px;left:-14px}.visual .phones{left:auto}}
+.visual .cut{height:500px;left:20px}
+.visual .phones{left:300px}
+.visual:before{content:"";position:absolute;left:-60px;bottom:-40px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,173,208,.55) 0,rgba(255,173,208,0) 68%)}
+@media(max-width:900px){.visual .cut{height:380px;left:0}.visual .phones{left:auto}.visual:before{width:380px;height:380px;left:-60px}}
 </style>
 </head>
 <body>
@@ -132,7 +133,7 @@ footer a{color:#fff}
 
   <div class="heroGrid">
     <div class="visual" aria-hidden="true">
-      <img class="cut" src="img/urania-cutout.png" alt="">
+      <img class="cut" src="img/urania-cutout.png?v=3" alt="">
       <div class="phones">
         <div class="ph back"><div class="scr"><div class="notch"></div><img class="disc" src="img/cover.jpg?v=2" alt=""></div></div>
         <div class="ph front"><div class="scr">
